@@ -94,7 +94,7 @@ export function KavramView({ locale }: { locale: Locale }) {
           {t.license.map((p) => <p key={p}>{p}</p>)}
           <ul className={s.files}>
             <li><a href={`${IMG}/LICENSE.txt`}>{t.licenseFile}</a></li>
-            <li><a href={`${IMG}/9-arketip-mit.zip`} download>{t.licenseZip}</a></li>
+            <li><a href="https://github.com/iskenderunic/9-arketip">{t.licenseRepo}</a></li>
           </ul>
         </div>
       </section>

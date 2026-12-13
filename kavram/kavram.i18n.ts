@@ -32,7 +32,7 @@ type Text = {
   licenseTitle: string;
   license: string[];
   licenseFile: string;
-  licenseZip: string;
+  licenseRepo: string;
 };
 
 export const KAVRAM_TEXT: Record<Locale, Text> = {
@@ -108,7 +108,7 @@ export const KAVRAM_TEXT: Record<Locale, Text> = {
       'Copyright (c) 2026 Mustafa İskender',
     ],
     licenseFile: 'Lisans metnini oku',
-    licenseZip: 'Metinleri ve kaynak kodu indir (zip)',
+    licenseRepo: 'GitHub’da aç',
   },
   en: {
     title: '9 Archetypes: the nine roles that bring an idea to life',
@@ -182,6 +182,6 @@ export const KAVRAM_TEXT: Record<Locale, Text> = {
       'Copyright (c) 2026 Mustafa İskender',
     ],
     licenseFile: 'Read the licence',
-    licenseZip: 'Download the texts and source code (zip)',
+    licenseRepo: 'Open on GitHub',
   },
 };
